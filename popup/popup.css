@@ -1,0 +1,37 @@
+body {
+    height: 20rem;
+    width: 20rem;
+    background-color: rgb(255, 255, 255);
+    margin: 1rem;
+    color: black;
+}
+
+img {
+    width: 4rem;
+    height: auto;
+}
+
+.lastdiv {
+    padding-bottom: 1rem;
+}
+
+.msg_box {
+    margin: 0.2rem;
+    height: 70vh;
+    width: auto;
+    background-color: rgba(210, 210, 210, 1);
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+.msg_box p {
+    margin: 0.5rem;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+#textarea {
+    background: rgb(210, 210, 210);
+    color: black;
+    resize: none;
+}
