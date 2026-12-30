@@ -1,0 +1,8 @@
+Mostrar chat
+Mostrar config
+Testar modelo 1
+Pedir para analisar pagina de qual OS e qual modelo ele e
+Testar modelo 2
+Pedir para falar qual app estou baixando e qual modelo ele e
+Testar modelo 3
+Mostrar falha
