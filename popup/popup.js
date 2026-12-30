@@ -147,6 +147,11 @@ const requestMsg = async () => {
     })
 
     const result = await response.json();
+    if (result.error) {
+        messages.pop()
+        msg_output.innerText = "Something bad happened, Purrw... Verify model name and Api Key on configuration page."
+        return
+    }
     response = result.choices[0].message;
 
     messages.push({
