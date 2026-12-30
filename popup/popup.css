@@ -6,6 +6,10 @@ body {
     color: black;
 }
 
+.hidden {
+    display: none;
+}
+
 img {
     width: 4rem;
     height: auto;
