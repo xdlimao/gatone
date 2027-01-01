@@ -1,6 +1,6 @@
 # Gatone
 
-#### Video Demo: `<ADD_VIDEO_DEMO_URL_HERE>`
+#### Video Demo: `https://youtu.be/XPM5_l8OgLY`
 
 ## Description
 
